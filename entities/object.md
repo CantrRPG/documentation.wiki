@@ -34,7 +34,7 @@ Please note that "long name" taken from `<CANTR OBJNAME ID=>` tag is not always 
 
 If you want to place object type name in some long-lasting place, like project name, then store unique_name of its type. Then it can be used in other translation tag like that: `<CANTR REPLACE NAME=item_{$uniqueName}_o>`. It's guaranteed that such tag exists for every existing type, so it's safe. Unfortunately it can't hold any object-specific things (like a title) so you have to find a way to keep them on your own (see how it's done for note titles in "pointat" or "take" actions).
 
-# Objects persistence
+# Object persistence
 Objects in the database should always be assumed as not persistent. That means, you should always think they can be removed from the database at some time in the future. There are no exceptions here, even if object cannot be disassembled or decay, even if it's an uneditable note.
 
 Objects removed from the game (e.g. disassembled or used resources) aren't deleted from the db immediately, because some of that data may be needed by already existing events seen by the people. (`<CANTR OBJNAME ID=>` tag).
