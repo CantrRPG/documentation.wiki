@@ -4,17 +4,23 @@ Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
 Cantr uses PHP 5.6
 Install php, mcrypt, mysql, and apache2
- `sudo add-apt-repository ppa:ondrej/php`
+
+`sudo add-apt-repository ppa:ondrej/php`
+
 `sudo apt-get update`
+
 May need to do sudo apt-get install python-software-properties
+
  `sudo apt-get install php5.6 php5.6-mysql php5.6-mcrypt apache2 mysql-server mysql-client`
+
  `sudo a2enmod php5.6`
 
  cd cantr
+
 `git clone https://gitlab.com/cantr/game.git`
- Enter password
 
 Change line 12 in /etc/apache2/sites-enabled/000-default.conf
+
  `DocumentRoot /home/joshuamonkey/cantr/test.cantr.net/www`
 
 Optional: Change first line of /etc/hosts for an alias in the browser, such as 
@@ -29,7 +35,7 @@ Add the following to /etc/apache2/apache2.conf:
  </Directory>
 ```
 
- sudo service apache2 restart
+ `sudo service apache2 restart`
 
 ```
  mysql -u root -p
@@ -41,11 +47,12 @@ Add the following to /etc/apache2/apache2.conf:
 ```
 
 Alternative method of importing the database dump:
- mysql -u root -p cantr_test < testdump.sql
 
- cd test.cantr.net
- mkdir config
- cp lib/config/database.config.json config/
+ `mysql -u root -p cantr_test < testdump.sql`
+
+ `cd test.cantr.net`
+ `mkdir config`
+` cp lib/config/database.config.json config/`
 
 Edit test.cantr.net/config/database.config.json:
 ```
@@ -62,16 +69,22 @@ Set owner of the folders and files to www-data (the Apache user). You can set yo
 sudo chown -R joshuamonkey:www-data test.cantr.net
 
 Fix file permissions (if necessary; Apache servers can be picky about file permissions):
- cd test.cantr.net/www
+
+ `cd test.cantr.net/www`
+
 Files: 
- find . -type f -print0 | xargs -0 chmod 644
+
+ `find . -type f -print0 | xargs -0 chmod 644`
+
 Directories: 
- find . -type d -print0 | xargs -0 chmod 755
+
+ `find . -type d -print0 | xargs -0 chmod 755`
 
 The test.cantr.net/www/ver folder needs to be writeable by all in order to load stylesheets. If you aren't getting stylesheets, try rebuilding the templates again after fixing file permissions.
- sudo chown test.cantr.net/www/ver
 
-cp test.cantr.net/lib/templatemgr.php test.cantr.net/www/
+`sudo chown test.cantr.net/www/ver`
+
+`cp test.cantr.net/lib/templatemgr.php test.cantr.net/www/`
 
 Go to http://127.0.0.1/templatemgr.php?page=tplman&rebuildall=1 in the browser, or go to 127.0.0.1/templatemgr.php (or localhost or cantr.loc) in the browser and click “Rebuild all”.
 
