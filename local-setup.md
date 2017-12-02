@@ -4,37 +4,41 @@ Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
 Cantr uses PHP 5.6
 Install php, mcrypt, mysql, and apache2
- sudo add-apt-repository ppa:ondrej/php
- sudo apt-get update
+ `sudo add-apt-repository ppa:ondrej/php`
+`sudo apt-get update`
 May need to do sudo apt-get install python-software-properties
- sudo apt-get install php5.6 php5.6-mysql php5.6-mcrypt apache2 mysql-server mysql-client
- sudo a2enmod php5.6
+ `sudo apt-get install php5.6 php5.6-mysql php5.6-mcrypt apache2 mysql-server mysql-client`
+ `sudo a2enmod php5.6`
 
  cd cantr
- svn co --username <username> http://cantr.org/cantr_web/trunk/ test.cantr.net
+`git clone https://gitlab.com/cantr/game.git`
  Enter password
 
 Change line 12 in /etc/apache2/sites-enabled/000-default.conf
- DocumentRoot /home/joshuamonkey/cantr/test.cantr.net/www
+ `DocumentRoot /home/joshuamonkey/cantr/test.cantr.net/www`
 
 Optional: Change first line of /etc/hosts for an alias in the browser, such as 
-127.0.0.1 cantr.loc
+`127.0.0.1 cantr.loc`
 
 Add the following to /etc/apache2/apache2.conf:
+```
  <Directory /home/joshuamonkey/cantr/test.cantr.net/www/>
   Options Indexes FollowSymLinks
   AllowOverride None
   Require all granted
  </Directory>
+```
 
  sudo service apache2 restart
 
+```
  mysql -u root -p
  CREATE DATABASE cantr_test;
  CREATE USER 'cantr'@'localhost' IDENTIFIED BY 'cantruser123';
  GRANT ALL PRIVILEGES ON cantr_test.* TO 'cantr'@'localhost';
  USE cantr_test;
  SOURCE /home/joshuamonkey/cantr/testdump.sql
+```
 
 Alternative method of importing the database dump:
  mysql -u root -p cantr_test < testdump.sql
@@ -44,12 +48,14 @@ Alternative method of importing the database dump:
  cp lib/config/database.config.json config/
 
 Edit test.cantr.net/config/database.config.json:
+```
  {
    "host": "localhost",
    "user": "cantr",
    "password": "cantruser123",
    "database": "cantr_test"
  }
+```
 
 
 Set owner of the folders and files to www-data (the Apache user). You can set your own group as the group so that you can edit files without using sudo.
