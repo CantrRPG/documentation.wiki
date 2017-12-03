@@ -18,7 +18,7 @@ This relies heavily on [Pro Git](https://git-scm.com/book/en/v2).
 
 * Login to Cantr server using SSH.
 * Go to folder /home/http/test.cantr.net.
-* Update the test server repository: `git fetch origin`.
+* Update the test server repository: `git pull`.
 * Switch to the branch you want to test: `git checkout add-resource-depletion`.
 
 Using `git commit` and `git push` you can keep making changes on your local computer; using `git fetch` you can keep updating the test environment.
