@@ -33,12 +33,16 @@ To create a new translation, click on 'Manage translations' on the bottom of the
 
 ## Updating production environment
 Production environment should always be on master branch, so no branch switching or anything is necessary.
+
 `git pull` should always be enough.
 
 ### Changes to the production code
 First, make sure the code works on your local environment. Then create a merge request of a branch to master branch in GitLab so it can be reviewed by the other people. After the merge request gets merged, your code is available on master. You can test it on test environment and if it works, then you can pull the commits from the master branch in the production directory.
-`cd /home/http/www.cantr.net/`
-`git pull`
+
+```
+cd /home/http/www.cantr.net/
+git pull
+```
 
 Remember that both the code and database of the intro server are separate from the MAIN server, so they need to be updated separately. (TODO)
 
