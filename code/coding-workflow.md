@@ -26,12 +26,20 @@ Using `git commit` and `git push` you can keep making changes on your local comp
 When you're done or taking a lengthy break, best to revert the test server back to the master branch: `git checkout master`.
 
 ## Changes to the database
+There is no database migration/versioning system, so changes need to be done manually when the code on TE is updated. You need to prepare the commands and execute them right after pulling the new code, either using mysql client `mysql -u root -p cantr_test` or phpmyadmin `mysql.cantr.net` (you need a password for both).
 
 ## Changes to text templates
+To create a new translation, click on 'Manage translations' on the bottom of the player page, then [add] button next to 'Website texts'. Finally, specify a tag name and its content. The target language should be English.
 
 ## Updating production environment
-
-*Can someone else fill this out, please?*
+Production environment should always be on master branch, so no branch switching or anything is necessary.
+`git pull` should always be enough.
 
 ### Changes to the production code
+First, make sure the code works on your local environment. Then create a merge request of a branch to master branch in GitLab so it can be reviewed by the other people. After the merge request gets merged, your code is available on master. You can test it on test environment and if it works, then you can pull the commits from the master branch in the production directory.
+`cd /home/http/www.cantr.net/`
+`git pull`
+
+Remember that both the code and database of the intro server are separate from the MAIN server, so they need to be updated separately. (TODO)
+
 ### Changes to the production database
