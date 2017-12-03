@@ -25,10 +25,13 @@ Using `git commit` and `git push` you can keep making changes on your local comp
 
 When you're done or taking a lengthy break, best to revert the test server back to the master branch: `git checkout master`.
 
+## Changes to the database
+
+## Changes to text templates
+
 ## Updating production environment
 
 *Can someone else fill this out, please?*
 
 ### Changes to the production code
 ### Changes to the production database
-
