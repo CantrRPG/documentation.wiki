@@ -32,17 +32,30 @@ There is no database migration/versioning system, so changes need to be done man
 To create a new translation, click on 'Manage translations' on the bottom of the player page, then [add] button next to 'Website texts'. Finally, specify a tag name and its content. The target language should be English.
 
 ## Updating production environment
-Production environment should always be on master branch, so no branch switching or anything is necessary.
-
-`git pull` should always be enough.
+Production environment (`/home/http/www.cantr.net/`) is not a git repository so the files need to be copied manually.
+You need to provide a list of files that have changed since the code was copied to production for the last time.
 
 ### Changes to the production code
-First, make sure the code works on your local environment. Then create a merge request of a branch to master branch in GitLab so it can be reviewed by the other people. After the merge request gets merged, your code is available on master. You can test it on test environment and if it works, then you can pull the commits from the master branch in the production directory.
+First, make sure the code works on your local environment. Then create a merge request of a branch to master branch in GitLab so it can be reviewed by the other people. After the merge request gets merged, your code is available on master. You can test it on test environment and if it works, then you can copy the files from the test environment to production environment.
 
 ```
 cd /home/http/www.cantr.net/
-git pull
+/root/tools/fdiff.sh
 ```
+
+You will see the list of all files that are different between TE and MAIN.
+
+Now you need to create a bash script that will copy the files from TE to MAIN. Usually just reuse file 'myexport.sh'. Its lines should look like that:
+
+`./live_export (name of file relative to /home/http/www.cantr.net directory)`
+
+e.g.
+`./live_export lib/classes/locations/LocationFinder.php`
+
+When the file is ready, then you can run the script to move all the files at the same time:
+`./myexport.sh`
+
+If you want to change the database, then you need to do it at the same time.
 
 Remember that both the code and database of the intro server are separate from the MAIN server, so they need to be updated separately. (TODO)
 
