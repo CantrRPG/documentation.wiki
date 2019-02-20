@@ -1,3 +1,3 @@
 * Administration
 
-[Introduction to the server](intro-server)
+[Introduction to the server](administration/intro-server)
