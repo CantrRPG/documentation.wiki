@@ -1,17 +1,17 @@
-* Administration
+# Administration
 
-[Introduction to the server](administration/intro-server)
-[Server restart](administration/server-restart)
+* [Introduction to the server](administration/intro-server)
+* [Server restart](administration/server-restart)
 
-* Code
+# Code
 
-[Coding workflow](code/coding-workflow)
-[Conventions](code/conventions)
-[Translation system](translation-system)
-[Database access and PDO](code/database-access-pdo)
-[Local setup](code/local-setup)
+* [Coding workflow](code/coding-workflow)
+* [Conventions](code/conventions)
+* [Translation system](translation-system)
+* [Database access and PDO](code/database-access-pdo)
+* [Local setup](code/local-setup)
 
-* Entities
+# Entities
 
-[Locations](entities/location)
-[Objects](entities/object)
+* [Locations](entities/location)
+* [Objects](entities/object)
