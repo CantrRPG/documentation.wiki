@@ -14,7 +14,7 @@ Each of these will be presented as a number - how many Days of Work (DoWs) worth
 The brief list of items, which will be explained in more detail tomorrow.
 
 ```
-DoWs	Thing
+DoWs		Thing
 147		Repairs
 168		Feed for animals
 10		Sunk Ships
