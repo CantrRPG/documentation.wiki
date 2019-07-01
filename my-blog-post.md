@@ -18,7 +18,7 @@ DoWs	Thing
 147		Repairs
 168		Feed for animals
 10		Sunk Ships
-24,5	Fireworks
+24,5		Fireworks
 3,5		Vehicle fuel
 266		Food for humans
 ```
@@ -60,7 +60,7 @@ sum_value 	SUM(number) 	subtype
 171.74287028799998 	10 	jib
 162.43866780789998 	11 	mainmast
 88.31782199399998 	5 	foremast
-54.74999999997 	9 	iron_shield
+54.74999999997 		9 	iron_shield
 ```
 ### Firework
 
