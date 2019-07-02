@@ -15,12 +15,12 @@ The brief list of items, which will be explained in more detail below.
 
 ```
 DoWs		Thing
-147		Repairs
-168		Feed for animals
-10		Sunk Ships
-24,5		Fireworks
-3,5		Vehicle fuel
 266		Food for humans
+168		Feed for animals
+147		Repairs
+24,5		Fireworks
+10		Sunk Ships
+3,5		Vehicle fuel
 ```
 Summarizing, 619 DoWs are consumed every day
 
@@ -31,7 +31,7 @@ Summarizing, 619 DoWs are consumed every day
 The types eaten most in terms of volume:
 
 ```
-amount 	subtype
+amount 		subtype
 14739501 	potatoes
 5772910 	carrots
 5360893 	rice
@@ -43,7 +43,7 @@ amount 	subtype
 
 The types eaten most in terms of value:
 ```
-DoWs 	subtype
+DoWs 		subtype
 7469.3717 	meat jerky
 6052.6727 	honey
 3661.4770 	smoked meat
@@ -87,7 +87,7 @@ repair_per_day 	number 	name
 The most valuable items that have sunk are masts and sails, as you can see here:
 
 ```
-sum_value 	SUM(number) 	subtype
+sum_value 		SUM(number)	subtype
 198.25434784900003 	10 	gaff_mainsail
 171.74287028799998 	10 	staysail
 171.74287028799998 	10 	jib
@@ -175,7 +175,7 @@ After the survey about universal taint was published in which majority (however 
 ### It's hard to attract new players
 
 
-### Especially when old players don't want it
+### Especially when old players don't help
 
  - "Let's do something to attract new players." and when something is done then "Do something that will REALLY help attracting new players, don't touch my pile of potatoes"
 
