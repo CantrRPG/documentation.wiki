@@ -1,35 +1,42 @@
-==Using Docker==  
+## Using Docker
+
+```bash
 git clone git@gitlab.com:cantr/game.git  
 cd game/docker  
 docker-compose up  
 ./scripts.sh  
+```
+
 Go to http://192.168.188.102:8083 in a browser to find your local Cantr.  
-Login with username: cantr_test password: test
+Login with username: `cantr_test` password: `test`
 
 To apply database updates, etc., do this again:  
+
+```bash
 docker-compose up  
 ./scripts.sh  
+```
 
 Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
-==Example Installation on Ubuntu==
+## Example Installation on Ubuntu
 
 Cantr uses PHP 5.6
 Install php, mcrypt, mysql, and apache2
 
-`sudo add-apt-repository ppa:ondrej/php`
+```bash
+sudo add-apt-repository ppa:ondrej/php
+sudo apt-get update
+```
 
-`sudo apt-get update`
+May need to do `sudo apt-get install python-software-properties`
 
-May need to do sudo apt-get install python-software-properties
-
- `sudo apt-get install php5.6 php5.6-mysql php5.6-mcrypt apache2 mysql-server mysql-client`
-
- `sudo a2enmod php5.6`
-
- cd cantr
-
-`git clone https://gitlab.com/cantr/game.git`
+```
+sudo apt-get install php5.6 php5.6-mysql php5.6-mcrypt apache2 mysql-server mysql-client`
+sudo a2enmod php5.6`
+cd cantr
+git clone https://gitlab.com/cantr/game.git
+```
 
 Change line 12 in /etc/apache2/sites-enabled/000-default.conf
 
@@ -39,6 +46,7 @@ Optional: Change first line of /etc/hosts for an alias in the browser, such as
 `127.0.0.1 cantr.loc`
 
 Add the following to /etc/apache2/apache2.conf:
+
 ```
  <Directory /home/joshuamonkey/cantr/test.cantr.net/www/>
   Options Indexes FollowSymLinks
@@ -60,14 +68,15 @@ Add the following to /etc/apache2/apache2.conf:
 
 Alternative method of importing the database dump:
 
- `mysql -u root -p cantr_test < testdump.sql`
-
- `cd test.cantr.net`
- `mkdir config`
-` cp lib/config/database.config.json config/`
+```bash
+mysql -u root -p cantr_test < testdump.sql
+cd test.cantr.net
+mkdir config
+cp lib/config/database.config.json config/
+```
 
 Edit test.cantr.net/config/database.config.json:
-```
+```json
  {
    "host": "localhost",
    "user": "cantr",
