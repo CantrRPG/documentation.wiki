@@ -3,6 +3,8 @@ git clone git@gitlab.com:cantr/game.git
 cd game/docker  
 docker-compose up  
 ./scripts.sh  
+Go to http://192.168.188.102:8083 in a browser to find your local Cantr.  
+Login with username: cantr_test password: test
 
 To apply database updates, etc., do this again:  
 docker-compose up  
