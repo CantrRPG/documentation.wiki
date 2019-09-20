@@ -4,6 +4,10 @@ cd game/docker
 docker-compose up  
 ./scripts.sh  
 
+To apply database updates, etc., do this again:  
+docker-compose up  
+./scripts.sh  
+
 Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
 ==Example Installation on Ubuntu==
