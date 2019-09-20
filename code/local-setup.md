@@ -1,8 +1,8 @@
-==Using Docker==
-git clone git@gitlab.com:cantr/game.git
-cd game/docker
-docker-compose up
-./scripts.sh
+==Using Docker==  
+git clone git@gitlab.com:cantr/game.git  
+cd game/docker  
+docker-compose up  
+./scripts.sh  
 
 Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
