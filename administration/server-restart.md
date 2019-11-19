@@ -22,4 +22,5 @@ For main server it's also good to remember about the real-time nodejs server. It
 ```bash
 systemctl restart node-real-time
 ```
-
+# Cron
+When stopping the game for a while, stop cron as well, for ticks.
