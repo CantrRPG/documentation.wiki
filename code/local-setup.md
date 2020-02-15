@@ -7,7 +7,7 @@ docker-compose up
 ./scripts.sh  
 ```
 
-Go to http://192.168.188.102:8083 in a browser to find your local Cantr.  
+Go to http://localhost:8083 in a browser to find your local Cantr.  
 Login with username: `cantr_test` password: `test`
 
 To apply database updates, etc., do this again:  
