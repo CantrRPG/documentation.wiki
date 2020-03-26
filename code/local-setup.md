@@ -39,10 +39,10 @@ sudo a2enmod php5.6`
 cd cantr
 git clone https://gitlab.com/cantr/game.git
 ```
-
+In the instructions below, change "$username" to your username on your computer.
 Change line 12 in /etc/apache2/sites-enabled/000-default.conf
 
- `DocumentRoot /home/joshuamonkey/cantr/test.cantr.net/www`
+ `DocumentRoot /home/$username/cantr/test.cantr.net/www`
 
 Optional: Change first line of /etc/hosts for an alias in the browser, such as 
 `127.0.0.1 cantr.loc`
@@ -50,7 +50,7 @@ Optional: Change first line of /etc/hosts for an alias in the browser, such as
 Add the following to /etc/apache2/apache2.conf:
 
 ```
- <Directory /home/joshuamonkey/cantr/test.cantr.net/www/>
+ <Directory /home/$username/cantr/test.cantr.net/www/>
   Options Indexes FollowSymLinks
   AllowOverride None
   Require all granted
@@ -65,7 +65,7 @@ Add the following to /etc/apache2/apache2.conf:
  CREATE USER 'cantr'@'localhost' IDENTIFIED BY 'cantruser123';
  GRANT ALL PRIVILEGES ON cantr_test.* TO 'cantr'@'localhost';
  USE cantr_test;
- SOURCE /home/joshuamonkey/cantr/testdump.sql
+ SOURCE /home/$username/cantr/testdump.sql
 ```
 
 Alternative method of importing the database dump:
@@ -89,7 +89,7 @@ Edit test.cantr.net/config/database.config.json:
 
 
 Set owner of the folders and files to www-data (the Apache user). You can set your own group as the group so that you can edit files without using sudo.
-sudo chown -R joshuamonkey:www-data test.cantr.net
+sudo chown -R $username:www-data test.cantr.net
 
 Fix file permissions (if necessary; Apache servers can be picky about file permissions):
 
