@@ -30,4 +30,4 @@ See [translation-system](translation system).
 To summarize:
 * Use the [$language_tag] format in Smarty templates for any text that the user will see.  
 * Create and edit language tags at the "Manage translations" tool at the bottom of your player page. 
-* Use the "Manage templates" tool to reload pages after there are changes in translations or code.
+* Use the "Manage templates" tool to reload pages after there are changes in translations or code of the Smarty template (whereas code in the PHP file will take effect immediately when refreshing the page).
