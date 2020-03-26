@@ -23,4 +23,7 @@ Preferably all of the smarty code, such as assigning variables, should be at the
 ## Including title
 For a new page, you do have to include the title. Use something like this:
 `{include file="template.title.[$lang].tpl" title="[$title_events]"}`
-The above is an example of including a Smarty template. The title_events is a language tag. Change title_events to the language tag of the new title, either using a language tag that already exists, or a new one of your choice (starting with title). See [translation system](translation system).
+The above is an example of including a Smarty template. The title_events is a language tag. Change title_events to the language tag of the new title, either using a language tag that already exists, or a new one of your choice (starting with title).
+
+# Translations and language tags
+See [translation system](translation system)
