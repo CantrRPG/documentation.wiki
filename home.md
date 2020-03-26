@@ -5,6 +5,7 @@
 
 # Code
 
+* [Introduction to Cantr's code](Introduction to Cantr's code) (start here)
 * [Coding workflow](code/coding-workflow)
 * [Conventions](code/conventions)
 * [Translation system](translation-system)
