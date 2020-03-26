@@ -1,3 +1,5 @@
+# Cantr is run on Linux
+
 ## Using Docker
 
 ```bash
@@ -19,7 +21,7 @@ docker-compose up
 
 Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
-## Example Installation on Ubuntu
+## Example Installation on Ubuntu Linux
 
 Cantr uses PHP 5.6
 Install php, mcrypt, mysql, and apache2
