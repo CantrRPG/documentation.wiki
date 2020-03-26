@@ -26,4 +26,8 @@ For a new page, you do have to include the title. Use something like this:
 The above is an example of including a Smarty template. The title_events is a language tag. Change title_events to the language tag of the new title, either using a language tag that already exists, or a new one of your choice (starting with title).
 
 # Translations and language tags
-See [translation system](translation system)
+See [translation-system](translation system).  
+To summarize:
+* Use the [$language_tag] format in Smarty templates for any text that the user will see.  
+* Create and edit language tags at the "Manage translations" tool at the bottom of your player page. 
+* Use the "Manage templates" tool to reload pages after there are changes in translations or code.
