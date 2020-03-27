@@ -23,7 +23,7 @@ Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
 And now the environment is ready to start working on it.
 
-# Outdated
+# Outdated - Don't do this- Use Docker above
 
 ## Example Installation on Ubuntu Linux
 
