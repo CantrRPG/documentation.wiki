@@ -74,3 +74,6 @@ Even though I'm pretty sure it's not needed, it wasn't able to prove there is ab
 
 # URL encryption
 It was introduced when Cantr was full of holes that allowed to perform SQL injection by GET parameters. People were using software automatically trying SQLI for every GET variable it notices. I'm almost sure that now everything is well escaped, but you can never be completely sure... unless you'll convert whole database interaction to use new DB access layer with prepared statements.
+
+# Constants
+All constants like PlayerConstants are located in lib/constants/PlayerConstants.php
