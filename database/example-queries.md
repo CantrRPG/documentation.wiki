@@ -1,4 +1,6 @@
-Page for example database queries, with explanations. These should be grouped by categories.
+this page is for example database queries, with explanations.
+Please add queries that you write to this page for future reference.
+These should be grouped by categories.
 
 ## Key performance metrics
 ### Speaking events within day range:
