@@ -11,7 +11,7 @@ This username and password is used to access specific pages like mysql.cantr.net
 `sudo htpasswd /home/http/.htpasswd <username>`
 
 ### To add htpasswd account to access groups
-`sudo vim /home/http/.htgroups`
+`sudo vim /home/http/.htgroups`  
 Add username to mysql group (and optionally progd group, though progd.cantr.net isn't used currently)
 
 ## To make a server user account
