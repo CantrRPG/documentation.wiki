@@ -10,3 +10,5 @@ When these templates are processed, the language tags will be replaced by the te
 
 ## Reload a template after a change in a translation
 To generate the html of a template for each language (allowing it to be viewed on the website), go to "Manage templates" at the bottom of your player page, and then click to rebuild the template of the page you are testing. You can also rebuild all templates, though it takes longer.
+
+See also https://gitlab.com/cantr/game/-/wikis/code/translation-system for more details on how the system works.
