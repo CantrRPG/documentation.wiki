@@ -1,6 +1,7 @@
 # Cantr is run on Linux
 
 ## Using Docker
+Note: If using a Linux virtual machine inside Windows, you may need to use vagrant for an image that already has docker installed. Example: https://app.vagrantup.com/pristine/boxes/ubuntu-budgie-18-x64
 
 ```bash
 git clone git@gitlab.com:cantr/game.git  
