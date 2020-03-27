@@ -21,6 +21,10 @@ docker-compose up
 
 Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
+And now the environment is ready to start working on it.
+
+# Outdated
+
 ## Example Installation on Ubuntu Linux
 
 Cantr uses PHP 5.6
