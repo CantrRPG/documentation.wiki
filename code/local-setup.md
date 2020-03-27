@@ -46,7 +46,7 @@ git clone https://gitlab.com/cantr/game.git
 In the instructions below, change "$username" to your username on your computer.
 Change line 12 in /etc/apache2/sites-enabled/000-default.conf
 
- `DocumentRoot /home/$username/cantr/test.cantr.net/www`
+ `DocumentRoot /home/$username/cantr/game/www`
 
 Optional: Change first line of /etc/hosts for an alias in the browser, such as 
 `127.0.0.1 cantr.loc`
@@ -54,7 +54,7 @@ Optional: Change first line of /etc/hosts for an alias in the browser, such as
 Add the following to /etc/apache2/apache2.conf:
 
 ```
- <Directory /home/$username/cantr/test.cantr.net/www/>
+ <Directory /home/$username/cantr/game/www/>
   Options Indexes FollowSymLinks
   AllowOverride None
   Require all granted
