@@ -25,11 +25,13 @@ docker-compose up
 ./scripts.sh  
 ```
 
-Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
+You can find PHPMyAdmin here (to see the database): http://localhost:8083/phpmyadmin/
 
 And now the environment is ready to start working on it.
 
 # Outdated - Don't do the below- Use Docker above
+
+Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
 
 ## Example Installation on Ubuntu Linux
 
