@@ -26,7 +26,7 @@ docker-compose up
 ```
 
 You can find PHPMyAdmin here (to see the database): http://localhost:8083/phpmyadmin/
-The username for the database and PHPMyAdmin is root and the password is empty.
+The username for the database and PHPMyAdmin is root and the password is empty (no password needed).
 
 And now the environment is ready to start working on it.
 
