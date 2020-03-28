@@ -9,7 +9,7 @@ cd game/docker
 docker-compose up  
 ./scripts.sh  
 ```
-
+If docker-compose works, it will say something like mysql success. If it pauses after that, do ctrl+c to end the process and then run ./scripts.sh.  
 To run the server, do docker-compose up at game/docker. You may or may not need to use sudo.  
 For example, to start the server, I use:  
 alias cantrloc="cd ~/cantr/game/docker && sudo docker-compose up"  
