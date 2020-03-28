@@ -10,6 +10,11 @@ docker-compose up
 ./scripts.sh  
 ```
 
+To run the server, do docker-compose up. You may or may not need to use sudo.
+For example, to start the server, I use:
+alias cantrloc="cd ~/cantr/game/docker && sudo docker-compose up"
+When this process is canceled, the server closes, so this must be running in order for the following step to work.
+
 Go to http://localhost:8083 in a browser to find your local Cantr.  
 Login with username: `cantr_test` password: `test`
 
