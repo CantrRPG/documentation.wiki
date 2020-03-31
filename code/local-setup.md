@@ -127,3 +127,8 @@ Go to http://127.0.0.1/templatemgr.php?page=tplman&rebuildall=1 in the browser, 
 Go to 127.0.0.1 (or localhost) in the browser.
 
 Check /var/log/apache2/error.log for errors.
+
+
+Type this in mysql terminal for getting access of member PlayersDepartment for cantr_test user.
+` insert ignore into access select 100, id from access_types; `
+
