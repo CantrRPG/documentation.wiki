@@ -30,6 +30,12 @@ The username for the database and PHPMyAdmin is root and the password is empty (
 
 And now the environment is ready to start working on it.
 
+
+
+Type this in mysql terminal for getting access of member PlayersDepartment for cantr_test user.
+
+``` insert ignore into access select 100, id from access_types; ```
+
 # Outdated - Don't do the below- Use Docker above
 
 Instructions on the forum: http://forum.cantr.org/viewtopic.php?f=7&t=20391
@@ -129,7 +135,4 @@ Go to 127.0.0.1 (or localhost) in the browser.
 Check /var/log/apache2/error.log for errors.
 
 
-Type this in mysql terminal for getting access of member PlayersDepartment for cantr_test user.
-
-``` insert ignore into access select 100, id from access_types; ```
 
