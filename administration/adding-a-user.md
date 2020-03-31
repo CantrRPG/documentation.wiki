@@ -15,4 +15,9 @@ This username and password is used to access specific pages like mysql.cantr.net
 Add username to mysql group (and optionally progd group, though progd.cantr.net isn't used currently)
 
 ## To make a server user account
-`sudo useradd <username>`
+```
+sudo adduser <username>`
+usermod -aG sudo <username>
+```
+The first command will ask for a password.
+The second command gives the user sudo access by entering their password.
