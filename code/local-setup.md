@@ -130,5 +130,6 @@ Check /var/log/apache2/error.log for errors.
 
 
 Type this in mysql terminal for getting access of member PlayersDepartment for cantr_test user.
-` insert ignore into access select 100, id from access_types; `
+
+``` insert ignore into access select 100, id from access_types; ```
 
