@@ -16,8 +16,8 @@ Add username to mysql group (and optionally progd group, though progd.cantr.net 
 
 ## To make a server user account
 ```
-sudo adduser <username>`
+adduser <username>`
 usermod -aG sudo <username>
 ```
-The first command will ask for a password.
+Perform above commands as root user. The first command will ask for a password.
 The second command gives the user sudo access by entering their password.
