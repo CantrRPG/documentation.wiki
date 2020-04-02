@@ -1,6 +1,6 @@
 # Administration
 
-* [Introduction to the server](administration/intro-server)
+* [Intro server](administration/intro-server)
 * [Server restart](administration/server-restart)
 
 # Code
