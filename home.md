@@ -16,3 +16,6 @@
 
 * [Locations](entities/location)
 * [Objects](entities/object)
+
+# Tasks
+* [Trello labels](tasks/labels)
