@@ -18,14 +18,17 @@ This relies heavily on [Pro Git](https://git-scm.com/book/en/v2).
 
 Note: It requires SSH access to the server.
 
+You should have your changes tested locally and merged with master branch before testing them on test server.
+
 * Login to Cantr server using SSH.
-* Go to folder /home/http/test.cantr.net.
-* Update the test server repository: `git pull`.
-* Switch to the branch you want to test: `git checkout user/<YOUR_USERNAME>/add-resource-depletion`.
+* Go to folder /home/http/test.cantr.net
+* Run `/root/tools/teup.sh` to pull the latest version of master, recompile SCSS styles and perform db migrations. If the script fails, then make sure the git repo in the directory you are in doesn't contain any local changes and its branch is currently master.
+* You can login to your account on http://test.cantr.net and perform manual tests
+* If you made any changes to smarty templates, then you need to run them manually here: http://test.cantr.net/index.php?page=tplman
 
-Using `git commit` and `git push` you can keep making changes on your local computer; using `git fetch` you can keep updating the test environment.
+When any new commit is added to master, you can run teup.sh script again.
 
-When you're done or taking a lengthy break, it's best to revert the test server back to the master branch: `git checkout master`.
+If you need to test something from your private branch on TE, then remember to always checkout it to master after work is done. But it's better to avoid that at all, because it may result in database corruption.
 
 # Changes to the database
 All changes you do for the database should be performed through database migration tool. When you make some change, for example add a column, you should write a database migration step in `MigrationManager`. It should be run just after upgrading the code using script `storage/setup_db.php`.
@@ -85,10 +88,12 @@ Now you need to create a bash script that will copy the files from TE to MAIN. U
 e.g.
 `./live_export lib/classes/locations/LocationFinder.php`
 
+When you remove some files, then instead of `live_export.sh` use simple `rm`
+
 When the file is ready, then you can run the script to move all the files at the same time:
 `./myexport.sh`
 
-If you want to change the database, then you need to do it at the same time.
+If you want to change the database, then it should be done at the same time.
 
 Remember that both the code and database of the intro server are separate from the MAIN server, so they need to be updated separately. (TODO)
 
