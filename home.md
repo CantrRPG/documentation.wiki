@@ -2,6 +2,7 @@
 
 * [Intro server](administration/intro-server)
 * [Server restart](administration/server-restart)
+* [Handling player support requests](administration/player-support)
 
 # Code
 
