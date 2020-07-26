@@ -1,0 +1,11 @@
+This document describes how to help solve player bugs.
+
+# Moving a vehicle
+A boat may be stuck, in which case you can move the boat to a free location in the water.  
+Once you have the name of the boat, use this query in the database, replacing 'Boat name' with the name of the boat (with quotation marks):  
+`SELECT * FROM `locations` WHERE name='Boat name'`  
+On the player info page, click [v] for the character that's in the vehicle. Go to the location page to see where the boat is.  
+Then, look at the x and y columns of the row for that boat in the database. Note down these values to make sure they are not forgotten.  
+Like graphs in math, x is horizontal and y is vertical.  
+Change the values as necessary for the boat.  
+Verify that the boat is in a good location.  
