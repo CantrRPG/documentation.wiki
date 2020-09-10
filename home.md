@@ -3,6 +3,7 @@
 * [Intro server](administration/intro-server)
 * [Server restart](administration/server-restart)
 * [Handling player support requests](administration/player-support)
+* [Adding a new language to the game](administration/add-new-language)
 
 # Code
 
