@@ -1,0 +1,3 @@
+It requires both changes in the code and in the database (by a migration step). Hopefully less changes in the code will be needed in the future, so if you aren't able to find some configuration files mentioned in the commit below, then maybe it already got better.
+
+A commit with an example - adding Japanese language: https://gitlab.com/cantr/game/-/commit/58e110f605303b7e608cfe6abec6fce7434ae531?merge_request_iid=129
