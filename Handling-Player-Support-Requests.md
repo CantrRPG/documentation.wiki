@@ -12,3 +12,6 @@ Use this query to find the ship in the `sailing` table, replacing 1 with the id 
 SELECT * FROM `sailing` where vessel=1`
 Change the x and y coordinates to be the same as what you changed them to in `locations`
 Verify through the character's location map that the boat is in a good location.  
+
+If you have permission to send manual events, you can send the following to the location of the boat if the boat is being moved away from the coast:
+"A large waves crashes against the nearby coast. As the water recedes, the boat is carried with it out into the sea."
