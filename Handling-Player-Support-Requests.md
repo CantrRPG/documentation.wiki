@@ -15,3 +15,4 @@ Verify through the character's location map that the boat is in a good location.
 
 If you have permission to send manual events, you can send the following to the location of the boat if the boat is being moved away from the coast:
 "A large wave crashes against the nearby coast. As the water recedes, the boat is carried with it out into the sea."
+"Wielka fala rozbija się o pobliskie wybrzeże. Gdy woda się cofa, łódź jest przenoszona do morza."
