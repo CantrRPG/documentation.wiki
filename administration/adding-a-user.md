@@ -15,13 +15,13 @@ This username and password is used to access specific pages like mysql.cantr.net
 Add username to mysql group (and optionally progd group, though progd.cantr.net isn't used currently)
 
 ## Message
-Hi , here's information to access mysql.cantr.net:
-Username: 
-Password: 
-cantr_test is for test.cantr.net
-cantr_cantr is the live database, so be careful.
-Also you can make changes in cantr_test for testing, and with cantr_cantr it's ok to query for statistics or to help with bug reports by players. Also when you write queries, it would be very helpful to put them here: https://gitlab.com/cantr/game/-/wikis/database/example-queries
-Just don't use the database for curiosity about what's going on the game.
+Hi , here's information to access mysql.cantr.net:  
+Username:   
+Password:   
+cantr_test is for test.cantr.net  
+cantr_cantr is the live database, so be careful.  
+Also you can make changes in cantr_test for testing, and with cantr_cantr it's ok to query for statistics or to help with bug reports by players. Also when you write queries, it would be very helpful to put them here: https://gitlab.com/cantr/game/-/wikis/database/example-queries  
+Just don't use the database for curiosity about what's going on the game.  
 
 ## To make a server user account
 ```
