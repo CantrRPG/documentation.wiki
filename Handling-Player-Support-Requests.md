@@ -9,7 +9,9 @@ Then, look at the x and y columns of the row for that boat in the database. Note
 Like graphs in math, x is horizontal and y is vertical. However, 0 starts at the top left. Increasing the number for y moves the boat down visually.  
 Change the values as necessary for the boat.  
 Use this query to find the ship in the `sailing` table, replacing 1 with the id of the boat:  
+
 SELECT * FROM `sailing` where vessel=1`  
+
 Change the x and y coordinates to be the same as what you changed them to in `locations`
 Verify through the character's location map that the boat is in a good location.  
 
