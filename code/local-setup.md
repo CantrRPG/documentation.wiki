@@ -3,15 +3,15 @@
 ## Using Docker
 Note: If using a Linux virtual machine inside Windows, you may need to use vagrant for an image that already has docker installed, or install it in the vagrant machine (for some reason vagrant works). Example: https://app.vagrantup.com/pristine/boxes/ubuntu-budgie-18-x64 This is because docker needs Hyper-V to be on and virtualbox needs it to be off.
 
-Install docker (e.g. sudo apt-get install docker)
+Install docker (e.g. sudo apt-get install docker-compose)
 
 ```bash
 git clone git@gitlab.com:cantr/game.git  
 cd game/docker  
-docker-compose up  
+sudo docker-compose up  
 ./scripts.sh  
 ```
-If docker-compose works, it will say something like mysql success. In a separate terminal, run ./scripts.sh.  
+If docker-compose works, it will say something like mysql success. In a separate terminal, run ./scripts.sh while docker is still running.  
 To run the server, do docker-compose up at game/docker. You may or may not need to use sudo.  
 For example, to start the server, I use:  
 alias cantrloc="cd ~/cantr/game/docker && sudo docker-compose up"  
