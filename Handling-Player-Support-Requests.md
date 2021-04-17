@@ -23,5 +23,5 @@ If you have permission to send manual events, you can send the following to the 
 - Spanish: "Una gran ola choca contra la costa cercana. A medida que el agua retrocede, el bote se lleva al mar."
 
 Or moving in a specific direction:
-"A large wave from the south crashes against the boat, pushing the boat north."
-"Uma grande onda do sul se choca contra o barco, empurrando o barco para o norte."
+- English: "A large wave from the south crashes against the boat, pushing the boat north."
+- Portuguese: "Uma grande onda do sul se choca contra o barco, empurrando o barco para o norte."
