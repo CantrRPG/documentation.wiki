@@ -19,6 +19,7 @@ If you have permission to send manual events, you can send the following to the 
 "A large wave crashes against the nearby coast. As the water recedes, the boat is carried with it out into the sea."  
 "Wielka fala rozbija się o pobliskie wybrzeże. Gdy woda się cofa, łódź jest przenoszona do morza."  
 "Uma grande onda bate contra a costa próxima. À medida que a água recua, o barco é levado consigo para o mar."  
+"Una gran ola choca contra la costa cercana. A medida que el agua retrocede, el bote se lleva al mar."
 
 Or moving in a specific direction:
 "A large wave from the south crashes against the boat, pushing the boat north."
