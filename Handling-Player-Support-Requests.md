@@ -16,10 +16,10 @@ Change the x and y coordinates to be the same as what you changed them to in `lo
 Verify through the character's location map that the boat is in a good location.  
 
 If you have permission to send manual events, you can send the following to the location of the boat if the boat is being moved away from the coast:
-"A large wave crashes against the nearby coast. As the water recedes, the boat is carried with it out into the sea."  
-"Wielka fala rozbija się o pobliskie wybrzeże. Gdy woda się cofa, łódź jest przenoszona do morza."  
-"Uma grande onda bate contra a costa próxima. À medida que a água recua, o barco é levado consigo para o mar."  
-"Una gran ola choca contra la costa cercana. A medida que el agua retrocede, el bote se lleva al mar."
+English: "A large wave crashes against the nearby coast. As the water recedes, the boat is carried with it out into the sea."  
+Polish: "Wielka fala rozbija się o pobliskie wybrzeże. Gdy woda się cofa, łódź jest przenoszona do morza."  
+Portuguese: "Uma grande onda bate contra a costa próxima. À medida que a água recua, o barco é levado consigo para o mar."  
+Spanish: "Una gran ola choca contra la costa cercana. A medida que el agua retrocede, el bote se lleva al mar."
 
 Or moving in a specific direction:
 "A large wave from the south crashes against the boat, pushing the boat north."
