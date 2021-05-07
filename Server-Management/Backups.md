@@ -15,7 +15,7 @@ do
 
   if [[ $0 ]]
   then
-    rm `date +%Y%m%d --date "1 days ago"`*${website}.tar.bz2
+    rm `date +%Y%m%d --date "0 days ago"`*${website}.tar.bz2
   fi
 
 done
