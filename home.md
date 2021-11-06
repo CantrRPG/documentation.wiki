@@ -23,4 +23,4 @@
 * [Trello labels](tasks/labels)
 
 # Database
-* (example-queries)
+* [example-queries](example-queries)
