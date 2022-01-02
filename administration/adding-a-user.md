@@ -25,6 +25,7 @@ Just don't use the database for curiosity about what's going on the game.
 
 ## To make a server user account
 ```
+export username="<username>"
 adduser $username
 usermod -aG sudo $username
 ```
@@ -38,7 +39,7 @@ mkdir .ssh
 cd .ssh
 echo $public_key >> authorized_keys
 cd ..
-chown -R matt:matt .ssh
+chown -R $username:$username .ssh
 chmod 700 .ssh
 chmod 644 .ssh/authorized_keys
 ```
