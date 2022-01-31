@@ -40,6 +40,8 @@ To zip and send a folder:
 Example:
 `USERNAME=jos && cd /home/archive-users && BACKUP_FILE=$USERNAME.tar.bz2 && sudo nice tar c --use-compress-program=lbzip2 --file $BACKUP_FILE $USERNAME && s3cmd put $BACKUP_FILE s3://server_backups_old/server_users/$BACKUP_FILE && sudo rm $BACKUP_FILE && sudo rm -rf $USERNAME`  
 
+Example:
+`cd /home/ && FOLDER=svn-to-git2 && BACKUP_FILE=$FOLDER.tar.bz2 && sudo nice tar c --use-compress-program=lbzip2 --file $BACKUP_FILE $FOLDER && s3cmd put $BACKUP_FILE s3://server_backups_old/svn/$BACKUP_FILE && sudo rm $BACKUP_FILE && sudo rm -rf $FOLDER` 
 
 root@cantr ~ # s3cmd ls cantr_backups  
 2010-01-03 12:17  s3://cantr_backups  
