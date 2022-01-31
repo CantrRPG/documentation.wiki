@@ -37,6 +37,10 @@ To zip and send a folder:
 `s3cmd put $BACKUP_FILE s3://server_backups_old/<folder name>/$BACKUP_FILE`  
 `rm $BACKUP_FILE`  
 
+Example:
+`USERNAME=jos && cd /home/archive-users && BACKUP_FILE=$USERNAME.tar.bz2 && sudo nice tar c --use-compress-program=lbzip2 --file $BACKUP_FILE $USERNAME && s3cmd put $BACKUP_FILE s3://server_backups_old/server_users/$BACKUP_FILE && rm $BACKUP_FILE && sudo rm -rf $USERNAME`  
+
+
 root@cantr ~ # s3cmd ls cantr_backups  
 2010-01-03 12:17  s3://cantr_backups  
 2016-05-15 18:36  s3://jelkink.speeches  
