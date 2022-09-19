@@ -64,13 +64,13 @@ ORDER BY players.register ASC
 ```
 
 ### Players who left
-select id,email,lastdate,register,(lastdate-register) from players where (lastdate-register)>200 AND email!="unknown@unknown.com" and status!=1
+`select id,email,lastdate,register,(lastdate-register) from players where (lastdate-register)>200 AND email!="unknown@unknown.com" and status!=1`
 
 Characters who reached certain age (by days):
-select id,player,lastdate-register from chars where (lastdate-register)>200
+`select id,player,lastdate-register from chars where (lastdate-register)>200`
 
 Inactive players of characters who reached certain age, without duplicates, by language:
-SELECT players.firstname,players.id,players.email FROM players LEFT JOIN (SELECT chars.player, chars.lastdate,chars.register FROM chars GROUP BY player) as char_player ON char_player.player=players.id WHERE (char_player.lastdate-char_player.register)>200 AND players.email!="unknown@unknown.com" AND players.status!=1 AND players.language=1
+`SELECT players.firstname,players.id,players.email FROM players LEFT JOIN (SELECT chars.player, chars.lastdate,chars.register FROM chars GROUP BY player) as char_player ON char_player.player=players.id WHERE (char_player.lastdate-char_player.register)>200 AND players.email!="unknown@unknown.com" AND players.status!=1 AND players.language=1`
 
 ## Players age
 ### Current players, age when joined:
