@@ -20,7 +20,7 @@ When this process is canceled, the server closes, so this must be running in ord
 Go to http://localhost:8083 in a browser to find your local Cantr.  
 Login with username: `cantr_test` password: `test`
 
-To apply database updates, etc., do this again:  
+To apply database updates, etc., do this again with two separate terminals:  
 
 ```bash
 docker-compose up  
