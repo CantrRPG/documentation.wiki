@@ -9,7 +9,7 @@ Install docker (e.g. sudo apt-get install docker-compose)
 git clone git@gitlab.com:cantr/game.git  
 cd game/docker  
 sudo docker-compose up  
-./scripts.sh  
+In a separate terminal: sudo ./scripts.sh  
 ```
 If docker-compose works, it will say something like mysql success. In a separate terminal, run ./scripts.sh while docker is still running.  
 To run the server, do docker-compose up at game/docker. You may or may not need to use sudo.  
