@@ -1,6 +1,8 @@
 # Cantr is run on Linux
 
 ## Using Docker
+[Example local setup video](https://vimeo.com/833186314/53438f2394?share=copy)
+
 Note: If using a Linux virtual machine inside Windows, you may need to use vagrant for an image that already has docker installed, or install it in the vagrant machine (for some reason vagrant works). Example: https://app.vagrantup.com/pristine/boxes/ubuntu-budgie-18-x64 This is because docker needs Hyper-V to be on and virtualbox needs it to be off.
 
 Install docker (e.g. sudo apt-get install docker-compose)
